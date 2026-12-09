@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.VectorAssembler","timestamp":1796828025506,"sparkVersion":"3.5.1","uid":"VectorAssembler_c0c6e7f37ba6","paramMap":{"outputCol":"features","inputCols":["square_footage","occupants","appliances","avg_temp","building_type_vec","day_of_week_vec"]},"defaultParamMap":{"outputCol":"VectorAssembler_c0c6e7f37ba6__output","handleInvalid":"error"}}
