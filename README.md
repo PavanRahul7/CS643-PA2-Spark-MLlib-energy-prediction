@@ -91,11 +91,13 @@ Go to **EMR > Clusters > Create cluster**:
 7. **IAM roles:** service role `EMR_DefaultRole`, instance profile `EMR_EC2_DefaultRole`
 8. Click **Create cluster** and wait until the status is **Waiting** (about 8 to 12 minutes).
 
-![EMR cluster summary: 1 primary and 3 core nodes, status Waiting](screenshots/01_emr_cluster_summary.png)
+![EMR cluster summary: 1 primary and 3 core nodes, status Waiting](<img width="1911" height="1012" alt="Screenshot 2026-12-09 152039" src="https://github.com/user-attachments/assets/deedd170-c4fe-493b-9618-468aecb0294e" />
+)
 
 The 4 cluster nodes run as `m5.xlarge` EC2 instances:
 
-![EC2 console showing the 4 running m5.xlarge EMR nodes](screenshots/02_ec2_cluster_instances.png)
+![EC2 console showing the 4 running m5.xlarge EMR nodes](<img width="1917" height="1013" alt="Screenshot 2026-12-09 152010" src="https://github.com/user-attachments/assets/9a6b6b14-f30f-4ff6-8bf6-9528c568f61a" />
+)
 
 Then open SSH. On the cluster page, under **EC2 security groups**, click the **Primary node** security group. Choose **Edit inbound rules > Add rule**, set Type **SSH**, Port **22**, Source **My IP**, and save.
 
