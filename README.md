@@ -218,7 +218,10 @@ newgrp docker            # apply the docker group in this session
 docker build -t pavanrahul2/cs643-energy-predict:latest .
 ```
 
-![Docker image built successfully on EC2](screenshots/05_docker_build.png)
+![Docker image built successfully on EC2](<img width="1245" height="578" alt="image" src="https://github.com/user-attachments/assets/2adbc674-848c-42ee-a382-756eab2c45c6" />
+
+<img width="1252" height="691" alt="image" src="https://github.com/user-attachments/assets/e253075a-78e9-45ef-9a89-e06e169b4f9f" />
+)
 
 Push it to Docker Hub. Log in with a Docker Hub personal access token as the password:
 
@@ -241,7 +244,8 @@ docker run --rm -v ~/testdata:/data \
   pavanrahul2/cs643-energy-predict:latest /data/ValidationDataset.csv
 ```
 
-![Prediction with Docker on EC2: RMSE 0.0137](screenshots/06_docker_run_prediction.png)
+![Prediction with Docker on EC2: RMSE 0.0137](<img width="1222" height="213" alt="image" src="https://github.com/user-attachments/assets/40cb5446-8980-4253-8a2d-b62a31add9c3" />
+)
 
 The image includes the trained model and all dependencies, so on any machine with Docker either style works:
 
