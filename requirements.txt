@@ -1,1 +1,8 @@
 pyspark==3.5.1
+
+Requirements
+ · TXT
+pyspark==3.5.1
+numpy<2.0
+setuptools
+ 
